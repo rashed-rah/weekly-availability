@@ -78,36 +78,8 @@
     }
   ],
   "grid": {
-    "mon": {
-      "s1": "status_mxw60jao",
-      "s2": "status_mxw60sfi",
-      "s3": "status_mxw60a55",
-      "s4": "status_mxw60a55",
-      "s5": "status_mxw60a55",
-      "s6": "status_mxw60a55"
-    },
-    "tue": {
-      "s1": "status_mxw60jao",
-      "s2": "status_mxw60sfi",
-      "s3": "status_mxw60a55",
-      "s4": "status_mxw60a55",
-      "s5": "status_mxw60a55",
-      "s6": "status_mxw60a55"
-    },
-    "wed": {
-      "s1": "status_mxw60jao",
-      "s2": "status_mxw60sfi",
-      "s3": "status_mxw60a55",
-      "s4": "status_mxw60a55",
-      "s5": "status_mxw60a55",
-      "s6": "status_mxw60a55"
-    },
-    "thu": {
-      "s1": "status_mxw60jao",
-      "s2": "status_mxw60sfi",
-      "s3": "status_mxw60a55"
-    }
+    "sun": {}
   },
   "notes": {},
-  "updatedAt": "2026-12-20T18:16:53.587Z"
+  "updatedAt": "2026-12-20T18:21:14.993Z"
 }
