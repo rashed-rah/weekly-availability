@@ -18,9 +18,96 @@
     "hideEditButton": false,
     "resetAtWeekEnd": false
   },
-  "slots": [],
-  "statuses": [],
-  "grid": {},
+  "slots": [
+    {
+      "id": "s1",
+      "start": "08:00",
+      "end": "09:30"
+    },
+    {
+      "id": "s2",
+      "start": "09:40",
+      "end": "11:10"
+    },
+    {
+      "id": "s3",
+      "start": "11:20",
+      "end": "12:50"
+    },
+    {
+      "id": "s4",
+      "start": "13:00",
+      "end": "14:30"
+    },
+    {
+      "id": "s5",
+      "start": "14:40",
+      "end": "16:10"
+    },
+    {
+      "id": "s6",
+      "start": "16:20",
+      "end": "17:50"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "status_mxw60a55",
+      "label": "Available in Office",
+      "color": "#10B981"
+    },
+    {
+      "id": "status_mxw60jao",
+      "label": "Not available",
+      "color": "#EF4444"
+    },
+    {
+      "id": "status_mxw60sfi",
+      "label": "Require appointment",
+      "color": "#0EA5E9"
+    },
+    {
+      "id": "status_mxw616ca",
+      "label": "In a meeting",
+      "color": "#EC4899"
+    },
+    {
+      "id": "status_mxw61iur",
+      "label": "Available Online",
+      "color": "#8B5CF6"
+    }
+  ],
+  "grid": {
+    "mon": {
+      "s1": "status_mxw60jao",
+      "s2": "status_mxw60sfi",
+      "s3": "status_mxw60a55",
+      "s4": "status_mxw60a55",
+      "s5": "status_mxw60a55",
+      "s6": "status_mxw60a55"
+    },
+    "tue": {
+      "s1": "status_mxw60jao",
+      "s2": "status_mxw60sfi",
+      "s3": "status_mxw60a55",
+      "s4": "status_mxw60a55",
+      "s5": "status_mxw60a55",
+      "s6": "status_mxw60a55"
+    },
+    "wed": {
+      "s1": "status_mxw60jao",
+      "s2": "status_mxw60sfi",
+      "s3": "status_mxw60a55",
+      "s4": "status_mxw60a55",
+      "s5": "status_mxw60a55",
+      "s6": "status_mxw60a55"
+    },
+    "thu": {
+      "s1": "status_mxw60jao",
+      "s2": "status_mxw60sfi",
+      "s3": "status_mxw60a55"
+    }
+  },
   "notes": {},
-  "updatedAt": "2026-12-20T18:12:45.341Z"
+  "updatedAt": "2026-12-20T18:16:53.587Z"
 }
