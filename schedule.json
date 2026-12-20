@@ -258,7 +258,7 @@
     },
     {
       "id": "status_mxw60sfi",
-      "label": "Require appointment",
+      "label": "Requires appointment",
       "color": "#0EA5E9"
     },
     {
@@ -394,5 +394,5 @@
     }
   },
   "notes": {},
-  "updatedAt": "2026-12-20T18:27:06.347Z"
+  "updatedAt": "2026-12-20T18:28:35.017Z"
 }
