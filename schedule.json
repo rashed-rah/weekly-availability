@@ -326,9 +326,9 @@
     },
     "wed": {
       "slot_mxw6adzr": "status_mxw60jao",
-      "slot_mxw6ap6v": "status_mxw60jao",
-      "slot_mxw6asr0": "status_mxw60a55",
-      "slot_mxw6avfm": "status_mxw60a55",
+      "slot_mxw6ap6v": "status_mxw60a55",
+      "slot_mxw6asr0": "status_mxw60jao",
+      "slot_mxw6avfm": "status_mxw60jao",
       "slot_mxw6axym": "status_mxw60a55",
       "slot_mxw6b1fr": "status_mxw60a55",
       "slot_mxw6b4ub": "status_mxw60a55",
@@ -394,5 +394,5 @@
     }
   },
   "notes": {},
-  "updatedAt": "2026-12-20T18:28:35.017Z"
+  "updatedAt": "2026-12-23T02:17:37.280Z"
 }
